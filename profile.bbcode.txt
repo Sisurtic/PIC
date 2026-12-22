@@ -112,7 +112,7 @@ https://raw.githubusercontent.com/Sisurtic/PIC/osu/collabs/collab-20250212.png
 [/imagemap][/box]
 [box=[centre]2025/3/12[/centre]]
 [imagemap]
-https://s2.loli.net/2025/03/13/3Vn5yxqZBIQscSD.png
+https://raw.githubusercontent.com/Sisurtic/PIC/osu/collabs/collab-20250312.png
 6.9 11.4 15.8 28.7 https://osu.ppy.sh/users/4314222 Kafuu Cirno
 22.4 10.4 9.5 24.2 https://osu.ppy.sh/users/36663278 Ztroit
 31.7 10.1 10.8 21.1 https://osu.ppy.sh/users/20265433 Skyzhou
